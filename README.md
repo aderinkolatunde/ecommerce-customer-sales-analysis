@@ -34,3 +34,7 @@ The Excel workbook containing the dataset and analysis is included in this repos
 
 ## Conclusion
 This project demonstrates the use of Microsoft Excel to organise, analyse, and interpret e-commerce sales data, with a focus on extracting meaningful business insights.
+
+## Dashboard Preview
+
+![E-commerce Customer Sales Dashboard](ecommerce-dashboard.png)
